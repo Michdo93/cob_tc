@@ -1,0 +1,12 @@
+TrajectoryPlannerROS:
+  max_vel_x: 3.7 #3
+  min_vel_x: -0.3 #3
+  max_rotational_vel: 3.7 # 0.04
+  max_vel_theta: 1.8 #.8
+  min_in_place_rotational_vel: 1.8 #0.01
+
+  acc_lim_th: 3.7 #3
+  acc_lim_x: 3.7 #
+  acc_lim_y: 3.7 #
+
+  holonomic_robot: true
